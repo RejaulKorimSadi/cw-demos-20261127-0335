@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JS Gas and Plumbing Services | Boilers, heating and plumbing in Leicester</title>
+<meta name="description" content="Boiler repairs, servicing, radiators and emergency plumbing across Leicester. Open 24 hours. Call 07922 286130.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0E1E3A;--deep:#16305C;--flame:#2F6BFF;--glow:#FF7A3D;--frost:#EEF3FA;--ink:#0E1E3A;--mute:#5B6B85;--line:#D6DFEC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--glow);outline-offset:3px;border-radius:6px}
+.demo{background:#000;color:#9fb6da;font-size:13px;text-align:center;padding:7px 12px}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.02em;line-height:1.05}
+
+.top{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.top:before{content:"";position:absolute;inset:auto -20% -60% 30%;height:120%;background:radial-gradient(closest-side,rgba(47,107,255,.35),transparent);pointer-events:none}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;position:relative}
+.brand{font:800 21px "Bricolage Grotesque",sans-serif;display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:26px;height:26px}
+.navcall{font-weight:600;text-decoration:none;border:1.5px solid rgba(255,255,255,.35);padding:10px 18px;border-radius:999px}
+.navcall:hover{background:#fff;color:var(--night)}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:56px 0 96px;position:relative}
+.hero h1{font-size:clamp(44px,6.4vw,86px);font-weight:800}
+.hero p{color:#C3D0E6;font-size:19px;max-width:30em;margin:22px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.b{display:inline-flex;align-items:center;gap:10px;font:600 17px "Instrument Sans",sans-serif;padding:16px 26px;border-radius:14px;text-decoration:none;border:0;cursor:pointer}
+.b-hot{background:var(--glow);color:#1b0d05}
+.b-hot:hover{background:#ff8f5c}
+.b-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.25)}
+.rating{display:flex;align-items:center;gap:12px;margin-top:30px;color:#C3D0E6;font-size:15px}
+.stars{color:#FFC94D;letter-spacing:2px;font-size:18px}
+
+.dial{position:relative;aspect-ratio:1;max-width:440px;margin-left:auto;width:100%}
+.dial svg{width:100%;height:100%;overflow:visible}
+.dial .read{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dial .t{font:800 clamp(44px,6vw,72px) "Bricolage Grotesque",sans-serif;letter-spacing:-.03em}
+.dial .s{color:#9fb6da;font-size:15px;max-width:15em;margin:4px auto 0}
+.dial .live{display:inline-flex;align-items:center;gap:8px;margin:14px auto 0;background:rgba(47,107,255,.18);border:1px solid rgba(47,107,255,.5);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+
+.triage{background:var(--frost);padding:96px 0}
+.triage h2{font-size:clamp(34px,4.4vw,52px);max-width:14em}
+.triage .lead{color:var(--mute);margin:14px 0 36px;max-width:36em}
+.tgrid{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-radius:14px;background:#fff;border:1.5px solid var(--line);font-weight:600}
+.opt[aria-pressed="true"]{background:var(--night);color:#fff;border-color:var(--night)}
+.opt:focus-visible{outline:3px solid var(--glow)}
+.panel{background:#fff;border-radius:22px;padding:36px;border:1.5px solid var(--line);min-height:100%}
+.panel h3{font-size:30px;margin-bottom:12px}
+.panel .now{border-left:4px solid var(--glow);padding:4px 0 4px 16px;margin:18px 0 26px;color:var(--ink)}
+.panel.warn .now{border-color:#E11D48}
+.panel .small{color:var(--mute);font-size:15px;margin-top:14px}
+
+.svc{padding:96px 0}
+.svc h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:40px}
+.list{display:grid;grid-template-columns:repeat(2,1fr);border-top:1.5px solid var(--ink)}
+.list div{padding:26px 24px 26px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:6px 16px}
+.list div:nth-child(odd){padding-right:40px;border-right:1px solid var(--line)}
+.list div:nth-child(even){padding-left:40px}
+.list svg{grid-row:span 2;width:32px;height:32px;color:var(--flame)}
+.list h3{font-size:22px}
+.list p{color:var(--mute)}
+
+.area{background:var(--night);color:#fff;padding:96px 0}
+.area .w{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.area h2{font-size:clamp(34px,4.4vw,52px)}
+.area p{color:#C3D0E6;margin:16px 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;font-size:15px}
+.area iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:22px;filter:saturate(.7)}
+
+.quote{padding:96px 0}
+.qgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.quote h2{font-size:clamp(34px,4.4vw,52px)}
+.quote .lead{color:var(--mute);margin:16px 0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label.full{grid-column:1/-1}
+input,select,textarea{font:400 17px "Instrument Sans",sans-serif;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--flame);outline:none;box-shadow:0 0 0 4px rgba(47,107,255,.15)}
+form .b{grid-column:1/-1;justify-content:center;background:var(--night);color:#fff}
+.done{display:none;grid-column:1/-1;background:var(--frost);border-radius:14px;padding:18px 20px}
+
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font:600 19px "Bricolage Grotesque",sans-serif;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";font-size:24px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{color:var(--mute);margin-top:10px}
+
+footer{background:#000;color:#8a9bb8;padding:36px 0 110px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;display:none;gap:10px;z-index:9}
+.bar a{flex:1;justify-content:center}
+
+@media(max-width:900px){
+.hero,.tgrid,.area .w,.qgrid{grid-template-columns:1fr}
+.dial{margin:0 auto;max-width:320px}
+.list{grid-template-columns:1fr}
+.list div:nth-child(odd),.list div:nth-child(even){padding:22px 0;border-right:0}
+.navcall{display:none}.bar{display:flex}
+form{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Free demo made for JS Gas and Plumbing Services Ltd by ChromaWave Digital Solutions. Not the official website.</div>
+
+<header class="top">
+ <div class="w">
+  <nav>
+   <a class="brand" href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4.5 2-7 2 1 3 3 3 5 1-2 1-6 1-10Z" fill="#FF7A3D"/></svg>JS Gas &amp; Plumbing</a>
+   <a class="navcall" href="tel:+447922286130">07922 286130</a>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1>Boiler down at 2am? We still pick up.</h1>
+    <p>Boiler repairs, servicing, radiators and leaks across Leicester. One local team, open 24 hours, with a clear price before any work starts.</p>
+    <div class="cta">
+     <a class="b b-hot" href="tel:+447922286130">Call 07922 286130</a>
+     <a class="b b-ghost" href="#triage">What's wrong?</a>
+    </div>
+    <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 from 163 Google reviews</span></div>
+   </div>
+   <div class="dial" aria-live="polite">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+     <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#FF7A3D"/></linearGradient></defs>
+     <circle cx="100" cy="100" r="92" fill="#132A52" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
+     <g id="ticks"></g>
+     <circle cx="100" cy="100" r="78" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-dasharray="490" stroke-dashoffset="0"/>
+     <g id="hand"><line x1="100" y1="100" x2="100" y2="30" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="30" r="5" fill="#FF7A3D"/></g>
+     <circle cx="100" cy="100" r="58" fill="#0E1E3A"/>
+    </svg>
+    <div class="read">
+     <div class="t" id="clock">--:--</div>
+     <div class="s">in Leicester right now</div>
+     <div class="live"><span class="dot"></span>Open 24 hours</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="triage" id="triage">
+ <div class="w">
+  <h2>Tell us what's happening.</h2>
+  <p class="lead">Pick the problem. You'll see what to do right now, and we'll bring the right parts when we arrive.</p>
+  <div class="tgrid">
+   <div class="opts" role="group" aria-label="Choose your problem" id="opts"></div>
+   <div class="panel" id="panel"></div>
+  </div>
+ </div>
+</section>
+
+<section class="svc">
+ <div class="w">
+  <h2>What we fix</h2>
+  <div class="list">
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/></svg><h3>Boiler repairs</h3><p>Fault codes, no ignition, pressure loss. Diagnosed and fixed, often in one visit.</p></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3 7-7"/><path d="M20 12a8 8 0 1 1-5-7.4"/></svg><h3>Boiler servicing</h3><p>A yearly check that keeps your boiler safe, efficient and in warranty.</p></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6v12M8 6v12M12 6v12M16 6v12M20 6v12M3 18h18"/></svg><h3>Radiators</h3><p>Cold spots, leaks and noisy pipes sorted. New radiators fitted.</p></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg><h3>Leaks and burst pipes</h3><p>Water stopped fast, damage limited, repair done properly.</p></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><h3>Central heating</h3><p>Whole-system checks, balancing and upgrades for an even, warm home.</p></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3v6a5 5 0 0 0 10 0V3M12 14v7"/></svg><h3>General plumbing</h3><p>Taps, toilets, showers and pipework. No job too small.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="area">
+ <div class="w">
+  <div>
+   <h2>Based in Leicester, out to you fast.</h2>
+   <p>Our base is at 9 Park View, LE3 6SJ. We cover the city and the towns around it.</p>
+   <div class="chips"><span>Leicester city</span><span>Braunstone</span><span>Glenfield</span><span>Oadby</span><span>Wigston</span><span>Blaby</span><span>Narborough</span><span>Birstall</span><span>Thurmaston</span><span>Syston</span></div>
+  </div>
+  <iframe title="Map of 9 Park View, Leicester" loading="lazy" src="https://maps.google.com/maps?q=9%20Park%20View%2C%20Leicester%20LE3%206SJ&output=embed"></iframe>
+ </div>
+</section>
+
+<section class="quote" id="quote">
+ <div class="w qgrid">
+  <div>
+   <h2>Get a price before we start.</h2>
+   <p class="lead">Send a few details and we'll call you back with a clear quote. Emergency? Calling is quickest.</p>
+   <details><summary>Do you charge a call-out fee?</summary><p>We tell you the full price on the phone before we come out, so there are no surprises.</p></details>
+   <details><summary>Do you work weekends and nights?</summary><p>Yes. We're open 24 hours, every day of the year.</p></details>
+   <details><summary>Which boilers do you work on?</summary><p>Tell us the make and model when you call, and we'll confirm straight away and bring the right parts.</p></details>
+  </div>
+  <form id="f">
+   <label>Your name<input name="n" autocomplete="name" required></label>
+   <label>Phone<input name="p" type="tel" autocomplete="tel" required></label>
+   <label>Postcode<input name="pc" autocomplete="postal-code" required></label>
+   <label>Problem<select name="j" id="job" required><option value="">Choose one</option></select></label>
+   <label class="full">Anything else?<textarea name="m" rows="3" placeholder="Boiler make, fault code, when it started"></textarea></label>
+   <button class="b" type="submit">Request a call back</button>
+   <div class="done" id="done" role="status">This is a demo, so your request wasn't sent. On the live site it goes straight to JS Gas and Plumbing. To book now, call <a href="tel:+447922286130">07922 286130</a>.</div>
+  </form>
+ </div>
+</section>
+
+<footer><div class="w"><span>JS Gas and Plumbing Services Ltd · 9 Park View, Leicester LE3 6SJ · 07922 286130</span><span>Demo design by ChromaWave Digital Solutions</span></div></footer>
+<div class="bar"><a class="b b-hot" href="tel:+447922286130">Call now</a><a class="b" style="background:var(--night);color:#fff" href="#quote">Get a quote</a></div>
+
+<script>
+var P=[
+ {k:"No heating",h:"Your heating has stopped.",d:"Check the boiler's display for a fault code and look at the pressure gauge. Write both down before you call. It helps us bring the right part first time."},
+ {k:"No hot water",h:"No hot water from the taps.",d:"Check whether the radiators still warm up. If neither works, the problem is usually in the boiler itself. If only hot water is out, it may be the diverter valve."},
+ {k:"Leak or burst pipe",h:"Water where it shouldn't be.",d:"Turn off the water at the stopcock, usually under the kitchen sink. Switch off any electrics near the water and catch drips with a bowl or towels."},
+ {k:"Low boiler pressure",h:"Pressure gauge below 1 bar.",d:"Low pressure stops most boilers working. It can often be topped up at the filling loop, but if it keeps dropping there's a leak somewhere in the system."},
+ {k:"I can smell gas",h:"Get out and call the gas emergency line.",d:"Leave the property, don't use light switches or flames, and call the National Gas Emergency Service on 0800 111 999. Once it's safe, call us for the repair.",w:1},
+ {k:"Annual boiler service",h:"Time for a service.",d:"A yearly service keeps your boiler safe, efficient and covered by its warranty. Pick a time that suits you and we'll confirm the price up front."}
+];
+var o=document.getElementById("opts"),pa=document.getElementById("panel"),job=document.getElementById("job");
+function show(i){
+ [].forEach.call(o.children,function(b,j){b.setAttribute("aria-pressed",j==i)});
+ var x=P[i];pa.className="panel"+(x.w?" warn":"");
+ pa.innerHTML="<h3>"+x.h+"</h3><p class='now'>"+x.d+"</p>"+(x.w?"":"<a class='b b-hot' href='tel:+447922286130'>Call 07922 286130</a> <a class='b' style='background:var(--frost)' href='#quote' data-i='"+i+"'>Request a call back</a><p class='small'>Open 24 hours, every day.</p>");
+ var q=pa.querySelector("[data-i]");if(q)q.onclick=function(){job.value=x.k};
+}
+P.forEach(function(x,i){
+ var b=document.createElement("button");b.className="opt";b.textContent=x.k;b.onclick=function(){show(i)};o.appendChild(b);
+ var op=document.createElement("option");op.textContent=x.k;job.appendChild(op);
+});
+show(0);
+var t=document.getElementById("ticks"),s="";
+for(var i=0;i<48;i++){var a=i*7.5*Math.PI/180,r1=i%4?86:82;s+="<line x1='"+(100+r1*Math.sin(a))+"' y1='"+(100-r1*Math.cos(a))+"' x2='"+(100+89*Math.sin(a))+"' y2='"+(100-89*Math.cos(a))+"' stroke='rgba(255,255,255,"+(i%4?.25:.6)+")' stroke-width='1.2'/>"}
+t.innerHTML=s;
+function tick(){
+ var n=new Date(),p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(n),h=+p[0].value,m=+p[2].value;
+ document.getElementById("clock").textContent=p[0].value+":"+p[2].value;
+ document.getElementById("hand").setAttribute("transform","rotate("+((h*60+m)/1440*360)+" 100 100)");
+}
+tick();setInterval(tick,15000);
+document.getElementById("f").onsubmit=function(e){e.preventDefault();document.getElementById("done").style.display="block";this.querySelector("button").style.display="none"};
+</script>
+</body>
+</html>
